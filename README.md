@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/icon.png" width="180" alt="Last One app icon"></p>
+
 # Last One
 
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-C0141C.svg)](LICENSE) [![Secret scan](https://github.com/0xhatter/last-one-widget/actions/workflows/secret-scan.yml/badge.svg)](https://github.com/0xhatter/last-one-widget/actions/workflows/secret-scan.yml) [![Checksums](https://github.com/0xhatter/last-one-widget/actions/workflows/checks.yml/badge.svg)](https://github.com/0xhatter/last-one-widget/actions/workflows/checks.yml)
@@ -27,6 +29,7 @@ Needs iOS 26.4 or later and the newest Claude app.
 | `BUILD_WITH_CLAUDE.md` | Step-by-step guide and the prompt to paste. |
 | `screenshots/` | Every size at the start, after taps, in dark mode, and the lid motion. |
 | `design/` | The pack design: closed and open renders, proportions, colours, parts and motion. |
+| `assets/` | The Last One icon and the repo's social preview card. |
 
 ## The pack
 
@@ -48,4 +51,6 @@ Bug reports, ideas and pull requests are welcome. Read [CONTRIBUTING.md](CONTRIB
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE). The pack design is original artwork and uses no tobacco brand's marks; please keep it that way in your copies.
+The code, docs, screenshots and the widget's drawn pack are MIT. See [LICENSE](LICENSE).
+
+The Last One icon in [`assets/`](assets/) is **not** covered by the MIT licence: all rights reserved. Please don't reuse it in your own copies; give your version its own icon.

@@ -4,6 +4,8 @@ All notable changes to Last One are listed here. Versions follow [Semantic Versi
 
 ## Unreleased
 
+- Add the Last One icon and a social preview card in `assets/`. The icon is not covered by the MIT licence.
+
 - Pin the GitHub Actions in both workflows to exact commits, so a changed tag upstream can't change what runs here. Dependabot keeps the pins up to date.
 
 ## 1.0.0 — 2026-12-15
