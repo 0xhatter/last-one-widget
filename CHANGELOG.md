@@ -4,6 +4,8 @@ All notable changes to Last One are listed here. Versions follow [Semantic Versi
 
 ## Unreleased
 
+- Pin the GitHub Actions in both workflows to exact commits, so a changed tag upstream can't change what runs here. Dependabot keeps the pins up to date.
+
 ## 1.0.0 — 2026-12-15
 
 First public release.
