@@ -24,6 +24,15 @@ Needs iOS 26.4 or later and the newest Claude app.
 | `claude-widget/SHA256SUMS` | Checksums, so Claude can confirm the files are complete. |
 | `BUILD_WITH_CLAUDE.md` | Step-by-step guide and the prompt to paste. |
 | `screenshots/` | Every size at the start, after taps, in dark mode, and the lid motion. |
+| `design/` | The pack design: closed and open renders, proportions, colours, parts and motion. |
+
+## The pack
+
+| Closed | Open |
+| --- | --- |
+| <img src="design/pack-closed.png" width="200"> | <img src="design/pack-open.png" width="200"> |
+
+See [design/](design/) for proportions, colours and the lid motion.
 
 ## Privacy
 
