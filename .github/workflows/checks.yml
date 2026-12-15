@@ -1,0 +1,27 @@
+# Checks that the published widget files match their checksums and that the widget
+# still asks for no outside access (no hosts, location or connector).
+name: Checksums
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checksums:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Widget files match SHA256SUMS
+        working-directory: claude-widget
+        run: sha256sum -c SHA256SUMS
+      - name: Widget asks for no outside access
+        run: |
+          jq -e '.hosts == [] and .location == false and .connector == null' claude-widget/widget.json
+          if grep -nE 'fetch\(|location\.current|claude\.ask|Image\(' claude-widget/widget.js; then
+            echo "widget.js must not fetch, use location, call Claude or load web images" >&2
+            exit 1
+          fi

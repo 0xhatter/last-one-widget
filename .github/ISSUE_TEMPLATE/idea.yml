@@ -1,0 +1,20 @@
+name: Idea
+description: Suggest a new feature or a change to the design.
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What should the widget do or look like, and why?
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Ground rules
+      options:
+        - label: It needs no websites, location, connected apps or logins.
+          required: true
+        - label: It uses no real tobacco brand's marks.
+          required: true

@@ -1,5 +1,7 @@
 # Last One
 
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-C0141C.svg)](LICENSE) [![Secret scan](https://github.com/0xhatter/last-one-widget/actions/workflows/secret-scan.yml/badge.svg)](https://github.com/0xhatter/last-one-widget/actions/workflows/secret-scan.yml) [![Checksums](https://github.com/0xhatter/last-one-widget/actions/workflows/checks.yml/badge.svg)](https://github.com/0xhatter/last-one-widget/actions/workflows/checks.yml)
+
 A daily tally on a flip-top pack, as a Home Screen widget for the Claude app on iPhone and iPad.
 
 Log a half or a whole with one tap, undo a mistake, and see the time since the last one and the last 7 days. The red lid flips open on each add, a filter tip drops into the pack, and the lid shuts again. A lid button keeps it open while you add more.
@@ -39,6 +41,10 @@ See [design/](design/) for proportions, colours and the lid motion.
 Each person who builds the widget keeps their own count on their own account. The widget sends nothing anywhere and needs no permissions.
 
 ![Dark mode](screenshots/dark-mode.png)
+
+## Contributing
+
+Bug reports, ideas and pull requests are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first; the short version: no outside access, original artwork only, and the checker must pass in every size. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md), and report security problems privately (see [SECURITY.md](SECURITY.md)). Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## Licence
 
