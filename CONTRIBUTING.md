@@ -28,7 +28,7 @@ Thanks for helping. Last One is a small Claude widget, so most changes are to on
 ## Ground rules
 
 - **No outside access.** No web images, websites, location, connected apps or logins. Pull requests that add any of these will be closed.
-- **Original artwork only.** No real tobacco brand's chevron, crest, name or lettering.
+- **Original artwork only.** The widget's drawn pack stays original: no real brand's name, logo, crest or lettering. Don't change or reuse the icon in `assets/`; it isn't MIT-licensed.
 - **The same box everywhere.** Every widget size draws the same pack; change its size, not its design.
 - **No personal data** in issues, code or screenshots, and never your own counts.
 - Be kind. See the [Code of Conduct](CODE_OF_CONDUCT.md).
